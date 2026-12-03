@@ -1,0 +1,171 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="OpenMed Solutions — your on-the-ground healthcare partner in Bangladesh."><title>OpenMed Solutions | Bangladesh Healthcare Market Access</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet"><style>
+:root{
+    --ink:#292929;
+    --purple:#4C2673;
+    --green:#0F9E75;
+    --lav:#F4EEF9;
+    --mint:#E6F7F1;
+    --white:#FFFFFF;
+    --muted:#424242;
+    --secondary-text:#666666;
+    --white-text:#FFFFFF;
+    --light-text:#F4EEF9;
+    --line:#E5E2E9;
+    --accent-border:#0F9E75;
+    --green-dark:#087354}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;color:var(--ink);font:15px/1.65 Inter,Arial,sans-serif;background:var(--white)}
+a{color:inherit;text-decoration:none}
+button,a{ -webkit-tap-highlight-color:transparent}
+a:focus-visible,button:focus-visible{outline:3px solid var(--green);outline-offset:4px}
+.wrap{width:min(1120px,calc(100% - 48px));margin:auto}
+header{background:var(--white);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:76px}
+.logo{font:700 24px/1 Poppins,sans-serif;white-space:nowrap}
+.logo span{color:var(--green)}
+.logo small{display:block;font:500 9px/1.5 Inter,sans-serif;letter-spacing:4px;color:var(--muted)}
+nav{display:flex;align-items:center;gap:19px;font-size:12px;font-weight:500}
+.actions{display:flex;gap:10px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border:1px solid var(--purple);border-radius:7px;background:var(--purple);color:var(--white-text);font-size:13px;font-weight:600;line-height:1.4;transition:transform .18s,filter .18s}
+.btn:hover,.contact:hover{filter:brightness(1.12);transform:translateY(-2px)}
+.outline{background:var(--white);color:var(--purple)}
+.green{background:var(--green);border-color:var(--green)}
+.wa{color:var(--green);border-color:var(--green);background:var(--white)}
+.nav .btn{font-size:11px;padding:11px 14px}
+.menu{display:none;background:var(--white);border:1px solid var(--line);border-radius:6px;padding:8px 12px;color:var(--ink)}
+section{padding:74px 0}
+.lav{background:var(--lav)}
+.hero{padding:84px 0}
+.hero-grid{display:grid;grid-template-columns:1.7fr 1fr;gap:12%;align-items:center}
+.eyebrow{font-size:11px;letter-spacing:1.8px;font-weight:700;color:var(--green);text-transform:uppercase;margin:0 0 10px}
+h1,h2,h3{font-family:Poppins,Arial,sans-serif;line-height:1.2;margin:0 0 14px}
+h1{font-size:clamp(35px,4.1vw,54px);letter-spacing:-1.5px}
+h2{font-size:30px;letter-spacing:-.6px}
+h3{font-size:17px}
+p{margin:0 0 14px;color:var(--muted)}
+.hero p:not(.eyebrow){font-size:17px;max-width:610px}
+.buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.card{padding:22px;border-radius:12px;background:var(--white);border:1px solid var(--line)}
+.signature{padding:27px}
+.signature h3{font-size:22px}
+.steps{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:13px}
+.steps li{display:flex;align-items:center;gap:12px;font-size:13px;font-weight:600}
+.circle{display:grid;place-items:center;flex:none;width:32px;height:32px;border-radius:50%;background:var(--purple);color:var(--white-text)}
+.steps li:last-child .circle{background:var(--green)}
+.grid3,.grid4,.grid2{display:grid;gap:16px}
+.grid3{grid-template-columns:repeat(3,1fr)}
+.grid4{grid-template-columns:repeat(4,1fr)}
+.grid2{grid-template-columns:repeat(2,1fr)}
+.wide{grid-column:1/-1}
+.tech{padding-bottom:0}
+.tech h2{font-size:20px}
+.tech .card{display:flex;gap:13px;padding:18px}
+.tech svg{width:24px;height:24px;flex:none;stroke:var(--green);fill:none;stroke-width:1.6}
+.card h3{margin-bottom:8px}
+.card p{font-size:14px;margin:0}
+.tech h3{font:600 14px Inter,sans-serif;margin:0 0 5px}
+.soft{background:var(--lav);border-color:transparent}
+.dark{background:var(--purple);color:var(--white-text);border-color:transparent}
+.dark p,.contact p{color:var(--light-text)}
+.dark .eyebrow,.contact .eyebrow{color:var(--light-text)}
+.services{margin-top:34px}
+.module .eyebrow{margin-bottom:7px}
+.module strong{display:block;font-size:12px;margin-top:9px}
+.packages{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.pill{border:1px solid var(--purple);border-radius:30px;padding:8px 16px;font-size:13px;background:var(--white)}
+.pill:last-child{background:var(--purple);color:var(--white-text)}
+.split{display:grid;grid-template-columns:1fr 1.95fr;gap:40px}
+.split .card{padding:15px 18px}
+.split h3{font:600 14px Inter,sans-serif;margin-bottom:4px}
+.split .btn{margin-top:12px}
+.why{background:var(--purple);color:var(--white-text)}
+.why .grid3{gap:28px 35px;margin-top:35px}
+.why h3{font:600 15px Inter,sans-serif;margin-bottom:7px}
+.why p{color:var(--light-text);font-size:14px;margin:0}
+.other{padding-bottom:28px}
+.other h2{font-size:26px}
+.other .card{padding:18px}
+.other h3{font-size:14px}
+.cta{text-align:center;padding-top:48px}
+.cta h2{margin-bottom:32px}
+.contact{text-align:left;display:block;padding:27px;border-radius:12px;background:var(--purple);color:var(--white-text);transition:transform .18s,filter .18s}
+.contact:last-child{background:var(--green)}
+.contact p{margin:0;font-size:14px}
+.contact h3{font-size:21px}
+.contact .eyebrow{font-size:10px}
+footer{background:var(--lav);padding:38px 0;font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:24px}
+footer p{margin:0}
+footer strong{font-size:17px}
+nav a:hover,footer a:hover{text-decoration:underline}
+@media(max-width:1100px){.nav{flex-wrap:wrap;gap:12px;padding:14px 0}
+nav{order:3;width:100%;justify-content:center}
+}
+@media(max-width:700px){.wrap{width:calc(100% - 36px)}
+section,.hero{padding:48px 0}
+.hero-grid,.split,.grid3,.grid4,.grid2{grid-template-columns:1fr;gap:14px}
+.hero-grid{gap:30px}
+.nav{flex-wrap:wrap}
+.menu{display:block;margin-left:auto}
+.nav .actions{display:none}
+nav{display:none;flex-direction:column;align-items:stretch;gap:0}
+nav.open{display:flex}
+nav a{padding:10px 0;border-top:1px solid var(--line)}
+.nav:has(nav.open) .actions{display:flex;order:4;width:100%;flex-wrap:wrap}
+.tech{padding-bottom:0}
+.other{padding-bottom:0}
+.why .grid3{gap:22px}
+footer .wrap{flex-direction:column}
+h2{font-size:26px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}
+*{transition:none!important}
+}
+
+
+/* OpenMed brand palette: alternating cards and accessible text */
+.logo{color:var(--purple)}
+
+.logo small{color:var(--secondary-text)}
+
+.eyebrow,.wa{color:var(--green-dark)}
+
+.green,.contact:last-child{background:var(--green-dark);border-color:var(--green-dark)}
+
+.services > .soft:nth-child(odd),#extras > .soft:nth-child(even){background:var(--mint)}
+
+.tech .card:nth-child(odd){background:var(--lav)}
+
+.tech .card:nth-child(even){background:var(--mint)}
+
+.tech .card:nth-child(odd) svg{stroke:var(--purple)}
+
+#projects .card:nth-child(even){background:var(--mint)}
+
+#projects .card:nth-child(odd){background:var(--lav)}
+
+footer{border-bottom:7px solid var(--accent-border)}
+
+
+/* SVG logo and footer contact icons */
+.logo{display:flex;align-items:center;flex-shrink:0}
+.logo img{display:block;width:160px;height:auto}
+footer .footer-detail{display:flex;align-items:flex-start;gap:9px;margin-top:7px}
+.footer-icon{width:18px;height:18px;flex:0 0 18px;color:var(--purple);margin-top:2px}
+.footer-detail a[href*="wa.me"]{color:var(--green-dark)}
+.footer-detail:has(a[href*="wa.me"]) .footer-icon{color:var(--green-dark)}
+.footer-detail a{overflow-wrap:anywhere}
+@media(max-width:700px){.logo img{width:130px}}
+</style></head><body><header><div class="wrap nav"><a class="logo" href="#home" aria-label="OpenMed Solutions home"><img src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPCEtLSBHZW5lcmF0b3I6IEFkb2JlIElsbHVzdHJhdG9yIDI0LjAuMSwgU1ZHIEV4cG9ydCBQbHVnLUluIC4gU1ZHIFZlcnNpb246IDYuMDAgQnVpbGQgMCkgIC0tPgo8c3ZnIHZlcnNpb249IjEuMSIgaWQ9IkxheWVyXzEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHg9IjBweCIgeT0iMHB4IgoJIHZpZXdCb3g9IjE0MCAzOTMgNzE5IDIxNCIgc3R5bGU9ImVuYWJsZS1iYWNrZ3JvdW5kOm5ldyAwIDAgMTAwMCAxMDAwOyIgeG1sOnNwYWNlPSJwcmVzZXJ2ZSI+CjxzdHlsZSB0eXBlPSJ0ZXh0L2NzcyI+Cgkuc3Qwe2ZpbGw6IzYwNjE2MTt9Cgkuc3Qxe2ZpbGw6IzIxNDI4RDt9Cgkuc3Qye2ZpbGw6IzREMkE3Mzt9Cgkuc3Qze2ZpbGw6IzEyOUU3Njt9Cjwvc3R5bGU+CjxnPgoJPGc+CgkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTM1NC4zOCw1OTguNTVjLTIuMjYsMC00LjQzLTAuMzItNi41LTAuOTdjLTIuMDctMC42NS0zLjcxLTEuNDgtNC45My0yLjVsMS44Ni00LjE4CgkJCWMxLjE2LDAuOTEsMi41OSwxLjY3LDQuMzEsMi4yOGMxLjcxLDAuNjEsMy40NiwwLjkxLDUuMjYsMC45MWMxLjUyLDAsMi43NC0wLjE2LDMuNjgtMC41YzAuOTQtMC4zMywxLjYzLTAuNzgsMi4wNy0xLjM1CgkJCWMwLjQ0LTAuNTYsMC42Ni0xLjIxLDAuNjYtMS45MmMwLTAuODgtMC4zMi0xLjU5LTAuOTUtMi4xM2MtMC42My0wLjU0LTEuNDYtMC45Ny0yLjQ2LTEuMjhjLTEuMDEtMC4zMi0yLjEzLTAuNjEtMy4zNS0wLjg5CgkJCWMtMS4yMy0wLjI4LTIuNDYtMC42LTMuNjgtMC45N2MtMS4yMy0wLjM3LTIuMzUtMC44Ni0zLjM1LTEuNDVjLTEuMDEtMC41OS0xLjgzLTEuMzktMi40Ni0yLjM4Yy0wLjY0LTAuOTktMC45NS0yLjI2LTAuOTUtMy44MQoJCQljMC0xLjU3LDAuNDItMy4wMSwxLjI2LTQuMzNjMC44NC0xLjMxLDIuMTMtMi4zNiwzLjg1LTMuMTVjMS43Mi0wLjc5LDMuOTEtMS4xOCw2LjU2LTEuMThjMS43NCwwLDMuNDYsMC4yMiw1LjE3LDAuNjYKCQkJYzEuNzEsMC40NCwzLjIsMS4wOCw0LjQ3LDEuOWwtMS43LDQuMThjLTEuMy0wLjc3LTIuNjQtMS4zNS00LjAyLTEuNzJjLTEuMzgtMC4zNy0yLjctMC41Ni0zLjk3LTAuNTZjLTEuNDksMC0yLjcsMC4xOC0zLjYyLDAuNTQKCQkJYy0wLjkzLDAuMzYtMS42LDAuODMtMi4wMywxLjQxYy0wLjQzLDAuNTgtMC42NCwxLjI0LTAuNjQsMS45OWMwLDAuODgsMC4zMSwxLjU5LDAuOTMsMi4xM2MwLjYyLDAuNTQsMS40MywwLjk2LDIuNDQsMS4yNgoJCQljMS4wMSwwLjMsMi4xMywwLjYsMy4zNywwLjg5YzEuMjQsMC4yOSwyLjQ4LDAuNjEsMy43LDAuOTdjMS4yMywwLjM2LDIuMzUsMC44MywzLjM1LDEuNDFjMS4wMSwwLjU4LDEuODIsMS4zNywyLjQ0LDIuMzYKCQkJYzAuNjIsMC45OSwwLjkzLDIuMjUsMC45MywzLjc3YzAsMS41NS0wLjQyLDIuOTctMS4yNiw0LjI4Yy0wLjg0LDEuMzEtMi4xMywyLjM2LTMuODcsMy4xNQoJCQlDMzU5LjIzLDU5OC4xNSwzNTcuMDMsNTk4LjU1LDM1NC4zOCw1OTguNTV6Ii8+CgkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTM5My4yOSw1OTguNTVjLTIuMjYsMC00LjM1LTAuMzctNi4yNS0xLjEyYy0xLjktMC43NS0zLjU2LTEuNzktNC45Ny0zLjEzYy0xLjQxLTEuMzQtMi41LTIuOTEtMy4yNy00LjcyCgkJCWMtMC43Ny0xLjgxLTEuMTYtMy43OS0xLjE2LTUuOTRjMC0yLjE1LDAuMzktNC4xMywxLjE2LTUuOTRjMC43Ny0xLjgxLDEuODYtMy4zOCwzLjI3LTQuNzJjMS40MS0xLjM0LDMuMDYtMi4zOCw0Ljk3LTMuMTIKCQkJYzEuOS0wLjc0LDMuOTctMS4xMiw2LjIxLTEuMTJjMi4yNiwwLDQuMzQsMC4zNyw2LjIzLDEuMTJjMS44OSwwLjc0LDMuNTQsMS43OSw0Ljk1LDMuMTJjMS40MSwxLjM0LDIuNSwyLjkxLDMuMjcsNC43MgoJCQljMC43NywxLjgxLDEuMTYsMy43OSwxLjE2LDUuOTRjMCwyLjE1LTAuMzksNC4xNC0xLjE2LDUuOTZjLTAuNzcsMS44Mi0xLjg2LDMuMzktMy4yNyw0LjcyYy0xLjQxLDEuMzItMy4wNiwyLjM2LTQuOTUsMy4xCgkJCUMzOTcuNTksNTk4LjE3LDM5NS41Myw1OTguNTUsMzkzLjI5LDU5OC41NXogTTM5My4yNSw1OTMuODNjMS40NiwwLDIuODEtMC4yNSw0LjA2LTAuNzRjMS4yNC0wLjUsMi4zMi0xLjIxLDMuMjMtMi4xMwoJCQljMC45MS0wLjkyLDEuNjItMiwyLjEzLTMuMjNjMC41MS0xLjIzLDAuNzctMi41OSwwLjc3LTQuMDhjMC0xLjQ5LTAuMjYtMi44NS0wLjc3LTQuMDhjLTAuNTEtMS4yMy0xLjIyLTIuMy0yLjEzLTMuMjMKCQkJYy0wLjkxLTAuOTItMS45OS0xLjY0LTMuMjMtMi4xM2MtMS4yNC0wLjUtMi41OS0wLjc0LTQuMDYtMC43NHMtMi44MSwwLjI1LTQuMDQsMC43NGMtMS4yMywwLjUtMi4zLDEuMjEtMy4yMywyLjEzCgkJCWMtMC45MywwLjkyLTEuNjQsMi0yLjE1LDMuMjNjLTAuNTEsMS4yMy0wLjc3LDIuNTktMC43Nyw0LjA4YzAsMS40NiwwLjI1LDIuODEsMC43Nyw0LjA2YzAuNTEsMS4yNCwxLjIyLDIuMzIsMi4xMywzLjI1CgkJCWMwLjkxLDAuOTIsMS45OSwxLjYzLDMuMjMsMi4xM0MzOTAuNDMsNTkzLjU4LDM5MS43OSw1OTMuODMsMzkzLjI1LDU5My44M3oiLz4KCQk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNNDIyLjg0LDU5OC4xM3YtMjguOTdoNS4zOHYyNC40MmgxNS4xNXY0LjU1SDQyMi44NHoiLz4KCQk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNNDY3Ljk2LDU5OC41NWMtMy45NywwLTcuMDgtMS4xMi05LjMzLTMuMzVjLTIuMjUtMi4yMy0zLjM3LTUuNDYtMy4zNy05LjY5di0xNi4zNWg1LjM4djE2LjE0CgkJCWMwLDIuOTgsMC42NCw1LjE1LDEuOTIsNi41YzEuMjgsMS4zNSwzLjEsMi4wMyw1LjQ0LDIuMDNjMi4zNSwwLDQuMTUtMC42OCw1LjQyLTIuMDNjMS4yNy0xLjM1LDEuOS0zLjUyLDEuOS02LjV2LTE2LjE0aDUuMwoJCQl2MTYuMzVjMCw0LjIyLTEuMTIsNy40NS0zLjM3LDkuNjlDNDc1LDU5Ny40Myw0NzEuOSw1OTguNTUsNDY3Ljk2LDU5OC41NXoiLz4KCQk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNNTAxLjc3LDU5OC4xM3YtMjQuNDJoLTkuNnYtNC41NWgyNC41OXY0LjU1aC05LjZ2MjQuNDJINTAxLjc3eiIvPgoJCTxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik01MjkuMDksNTk4LjEzdi0yOC45N2g1LjM4djI4Ljk3SDUyOS4wOXoiLz4KCQk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNNTY0LjE1LDU5OC41NWMtMi4yNiwwLTQuMzUtMC4zNy02LjI1LTEuMTJjLTEuOS0wLjc1LTMuNTYtMS43OS00Ljk3LTMuMTNjLTEuNDEtMS4zNC0yLjUtMi45MS0zLjI3LTQuNzIKCQkJYy0wLjc3LTEuODEtMS4xNi0zLjc5LTEuMTYtNS45NGMwLTIuMTUsMC4zOS00LjEzLDEuMTYtNS45NGMwLjc3LTEuODEsMS44Ni0zLjM4LDMuMjctNC43MmMxLjQxLTEuMzQsMy4wNi0yLjM4LDQuOTctMy4xMgoJCQljMS45LTAuNzQsMy45Ny0xLjEyLDYuMjEtMS4xMmMyLjI2LDAsNC4zNCwwLjM3LDYuMjMsMS4xMmMxLjg5LDAuNzQsMy41NCwxLjc5LDQuOTUsMy4xMmMxLjQxLDEuMzQsMi41LDIuOTEsMy4yNyw0LjcyCgkJCWMwLjc3LDEuODEsMS4xNiwzLjc5LDEuMTYsNS45NGMwLDIuMTUtMC4zOSw0LjE0LTEuMTYsNS45NmMtMC43NywxLjgyLTEuODYsMy4zOS0zLjI3LDQuNzJjLTEuNDEsMS4zMi0zLjA2LDIuMzYtNC45NSwzLjEKCQkJQzU2OC40NCw1OTguMTcsNTY2LjM4LDU5OC41NSw1NjQuMTUsNTk4LjU1eiBNNTY0LjEsNTkzLjgzYzEuNDYsMCwyLjgxLTAuMjUsNC4wNi0wLjc0YzEuMjQtMC41LDIuMzItMS4yMSwzLjIzLTIuMTMKCQkJYzAuOTEtMC45MiwxLjYyLTIsMi4xMy0zLjIzYzAuNTEtMS4yMywwLjc3LTIuNTksMC43Ny00LjA4YzAtMS40OS0wLjI2LTIuODUtMC43Ny00LjA4Yy0wLjUxLTEuMjMtMS4yMi0yLjMtMi4xMy0zLjIzCgkJCWMtMC45MS0wLjkyLTEuOTktMS42NC0zLjIzLTIuMTNjLTEuMjQtMC41LTIuNTktMC43NC00LjA2LTAuNzRzLTIuODEsMC4yNS00LjA0LDAuNzRjLTEuMjMsMC41LTIuMywxLjIxLTMuMjMsMi4xMwoJCQljLTAuOTMsMC45Mi0xLjY0LDItMi4xNSwzLjIzYy0wLjUxLDEuMjMtMC43NywyLjU5LTAuNzcsNC4wOGMwLDEuNDYsMC4yNSwyLjgxLDAuNzcsNC4wNmMwLjUxLDEuMjQsMS4yMiwyLjMyLDIuMTMsMy4yNQoJCQljMC45MSwwLjkyLDEuOTksMS42MywzLjIzLDIuMTNDNTYxLjI5LDU5My41OCw1NjIuNjQsNTkzLjgzLDU2NC4xLDU5My44M3oiLz4KCQk8cG9seWdvbiBjbGFzcz0ic3QwIiBwb2ludHM9IjYxOS40NSw1NjkuMTYgNjE5LjQ1LDU5OC4xMyA2MTUuMDEsNTk4LjEzIDU5OS4wNCw1NzguNTEgNTk5LjA0LDU5OC4xMyA1OTMuNjksNTk4LjEzIAoJCQk1OTMuNjksNTY5LjE2IDU5OC4xMyw1NjkuMTYgNjE0LjEsNTg4Ljc5IDYxNC4xLDU2OS4xNiAJCSIvPgoJCTxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik02NDQuNDgsNTk4LjU1Yy0yLjI2LDAtNC40My0wLjMyLTYuNS0wLjk3Yy0yLjA3LTAuNjUtMy43MS0xLjQ4LTQuOTMtMi41bDEuODYtNC4xOAoJCQljMS4xNiwwLjkxLDIuNTksMS42Nyw0LjMsMi4yOGMxLjcxLDAuNjEsMy40NiwwLjkxLDUuMjYsMC45MWMxLjUyLDAsMi43NS0wLjE2LDMuNjgtMC41YzAuOTQtMC4zMywxLjYzLTAuNzgsMi4wNy0xLjM1CgkJCWMwLjQ0LTAuNTYsMC42Ni0xLjIxLDAuNjYtMS45MmMwLTAuODgtMC4zMi0xLjU5LTAuOTUtMi4xM2MtMC42NC0wLjU0LTEuNDYtMC45Ny0yLjQ2LTEuMjhjLTEuMDEtMC4zMi0yLjEzLTAuNjEtMy4zNS0wLjg5CgkJCWMtMS4yMy0wLjI4LTIuNDYtMC42LTMuNjgtMC45N2MtMS4yMy0wLjM3LTIuMzUtMC44Ni0zLjM1LTEuNDVjLTEuMDEtMC41OS0xLjgzLTEuMzktMi40Ni0yLjM4Yy0wLjYzLTAuOTktMC45NS0yLjI2LTAuOTUtMy44MQoJCQljMC0xLjU3LDAuNDItMy4wMSwxLjI2LTQuMzNjMC44NC0xLjMxLDIuMTItMi4zNiwzLjg1LTMuMTVjMS43Mi0wLjc5LDMuOTEtMS4xOCw2LjU2LTEuMThjMS43NCwwLDMuNDYsMC4yMiw1LjE3LDAuNjYKCQkJczMuMiwxLjA4LDQuNDcsMS45bC0xLjcsNC4xOGMtMS4zLTAuNzctMi42NC0xLjM1LTQuMDEtMS43MmMtMS4zOC0wLjM3LTIuNzEtMC41Ni0zLjk3LTAuNTZjLTEuNDksMC0yLjcsMC4xOC0zLjYyLDAuNTQKCQkJYy0wLjkyLDAuMzYtMS42LDAuODMtMi4wMywxLjQxYy0wLjQzLDAuNTgtMC42NCwxLjI0LTAuNjQsMS45OWMwLDAuODgsMC4zMSwxLjU5LDAuOTMsMi4xM2MwLjYyLDAuNTQsMS40MywwLjk2LDIuNDQsMS4yNgoJCQljMS4wMSwwLjMsMi4xMywwLjYsMy4zNywwLjg5YzEuMjQsMC4yOSwyLjQ4LDAuNjEsMy43LDAuOTdjMS4yMywwLjM2LDIuMzUsMC44MywzLjM1LDEuNDFjMS4wMSwwLjU4LDEuODIsMS4zNywyLjQ0LDIuMzYKCQkJYzAuNjIsMC45OSwwLjkzLDIuMjUsMC45MywzLjc3YzAsMS41NS0wLjQyLDIuOTctMS4yNiw0LjI4Yy0wLjg0LDEuMzEtMi4xMywyLjM2LTMuODcsMy4xNVM2NDcuMTMsNTk4LjU1LDY0NC40OCw1OTguNTV6Ii8+Cgk8L2c+CjwvZz4KPHBhdGggY2xhc3M9InN0MSIgZD0iTTI5Mi4zLDQ1NC4wOWMwLTAuMDEsMC0wLjAxLTAuMDEtMC4wMmgtMC4wMWMwLjAxLDAuMDMsMC4wMiwwLjA2LDAuMDMsMC4wOUwyOTIuMyw0NTQuMDl6Ii8+CjxwYXRoIGNsYXNzPSJzdDIiIGQ9Ik0zNjEuOTgsNDczLjExYy0zLjUyLTYuMjgtOC4zNi0xMS4xNC0xNC41My0xNC42MmMtNi4xNy0zLjQ3LTEzLjEzLTUuMi0yMC45LTUuMgoJYy03LjE0LDAtMTMuNTcsMS42MS0xOS4yNyw0LjgyYy01LjAyLDIuODMtOS4xMSw2LjgtMTIuMjcsMTEuOTFjLTAuMDEsMC0wLjAxLDAuMDEtMC4wMSwwLjAxdi0wLjFsLTAuMDMtMC4xOAoJYy0wLjIxLTMuMzYtMC42NC02LjY3LTEuMjgtOS44OWMtMC4zOS0xLjk0LTAuODYtMy44NS0xLjM5LTUuNzFjLTAuMDEtMC4wMy0wLjAyLTAuMDYtMC4wMy0wLjA5aDAuMDEKCWMtOC43OC0zMC41Ni0zNy01Mi45OC03MC4zNi01Mi45OGMtNDAuMzYsMC03My4xOSwzMi44My03My4xOSw3My4xOWMwLDQwLjM2LDMyLjgzLDczLjIsNzMuMTksNzMuMgoJYzI2LjQ0LDAsNDkuNjQtMTQuMDksNjIuNTEtMzUuMTR2NTMuNDdoMTEuMDN2LTQ1LjY4YzMuMTYsNC44NSw3LjE0LDguNjUsMTEuOTcsMTEuNDJjNS42OSwzLjI2LDEyLjA2LDQuODksMTkuMTEsNC44OQoJYzcuNzcsMCwxNC43My0xLjc2LDIwLjktNS4yOGM2LjE3LTMuNTIsMTEuMDEtOC40LDE0LjUzLTE0LjYxYzMuNTItNi4yMiw1LjI5LTEzLjQ4LDUuMjktMjEuNzYKCUMzNjcuMjcsNDg2LjYsMzY1LjUsNDc5LjM4LDM2MS45OCw0NzMuMTF6IE0yMjEuOTQsNTM1LjY4Yy0zMy44NSwwLTYxLjM5LTI3LjU0LTYxLjM5LTYxLjRjMC0zMy44NSwyNy41NC02MS4zOSw2MS4zOS02MS4zOQoJYzMzLjg2LDAsNjEuNCwyNy41NCw2MS40LDYxLjM5QzI4My4zMyw1MDguMTQsMjU1Ljc5LDUzNS42OCwyMjEuOTQsNTM1LjY4eiBNMzUyLjIsNTExLjQ5Yy0yLjcsNC44Mi02LjMyLDguNTUtMTAuODgsMTEuMTkKCWMtNC41NiwyLjY0LTkuNzQsMy45Ni0xNS41NCwzLjk2Yy01LjgsMC0xMS4wMS0xLjMzLTE1LjYyLTMuOTZjLTQuNjEtMi42NS04LjIzLTYuMzctMTAuODgtMTEuMTljLTIuNjUtNC44MS0zLjk2LTEwLjM5LTMuOTYtMTYuNwoJYzAtNi4zMiwxLjMyLTExLjg3LDMuOTYtMTYuNjNjMi42NS00Ljc2LDYuMjctOC41LDEwLjg4LTExLjE4YzQuNjEtMi43LDkuODItNC4wNSwxNS42Mi00LjA1YzUuOCwwLDEwLjk4LDEuMzYsMTUuNTQsNC4wNQoJYzQuNTUsMi42OSw4LjE4LDYuNDIsMTAuODgsMTEuMThjMi43LDQuNzYsNC4wNCwxMC4zMSw0LjA0LDE2LjYzQzM1Ni4yNCw1MDEuMSwzNTQuODksNTA2LjY4LDM1Mi4yLDUxMS40OXoiLz4KPHBhdGggY2xhc3M9InN0MiIgZD0iTTQ0NC45Nyw0NzMuMTFjLTMuNDItNi4yNy04LjExLTExLjE0LTE0LjA3LTE0LjYxYy01Ljk2LTMuNDctMTIuNzctNS4yLTIwLjQ0LTUuMgoJYy03LjU2LDAtMTQuMzcsMS43OC0yMC40Myw1LjM2Yy02LjA2LDMuNTgtMTAuODMsOC40Ny0xNC4zLDE0LjY5Yy0xLjQyLDIuNTMtMi41NSw1LjIzLTMuMzgsOC4wOGgxMC45CgljMC40OC0xLjM0LDEuMDYtMi42NCwxLjczLTMuODljMi40OC00LjY2LDUuOTUtOC4yOSwxMC40MS0xMC44N2M0LjQ2LTIuNTksOS40OC0zLjg5LDE1LjA3LTMuODljNS43LDAsMTAuNzMsMS4zLDE1LjA4LDMuODkKCWM0LjM1LDIuNTgsNy44LDYuMTksMTAuMzMsMTAuOGMyLjA2LDMuNzQsMy4yOSw3LjkxLDMuNjgsMTIuNTFoLTY4LjhjLTAuMTUsMS41Ny0wLjIyLDMuMTctMC4yMiw0LjgyYzAsOC4wOCwxLjgxLDE1LjI1LDUuNDQsMjEuNTIKCWMzLjYzLDYuMjcsOC42NSwxMS4xOSwxNS4wNywxNC43NmM2LjQyLDMuNTgsMTMuODgsNS4zNiwyMi4zOCw1LjM2YzYuNTMsMCwxMi41MS0xLjE0LDE3Ljk1LTMuNDFjNS40My0yLjI4LDkuOTctNS42LDEzLjYtOS45NQoJbC02LjIyLTcuMTVjLTMuMTEsMy42My02LjgxLDYuMzItMTEuMTEsOC4wOGMtNC4zLDEuNzYtOC45NCwyLjY0LTEzLjkxLDIuNjRjLTYuMzIsMC0xMS45NC0xLjMyLTE2Ljg2LTMuOTYKCWMtNC45Mi0yLjY0LTguNzYtNi4zMi0xMS41LTExLjAzYy0yLjMxLTMuOTUtMy42NC04LjQzLTQuMDEtMTMuNDRoNjguNTdjMC0wLjYyLDAuMDMtMS4yMiwwLjA4LTEuNzljMC4wNS0wLjU3LDAuMDctMS4xMSwwLjA3LTEuNjMKCUM0NTAuMDksNDg2LjYsNDQ4LjM5LDQ3OS4zOCw0NDQuOTcsNDczLjExeiIvPgo8cGF0aCBjbGFzcz0ic3QyIiBkPSJNNTM2LjgxLDQ4OC4yNnY0Ny4zOWgtMTEuMDN2LTQ2LjMxYzAtOC42LTIuMTUtMTUuMDktNi40NS0xOS41Yy00LjMtNC40LTEwLjM0LTYuNjEtMTguMS02LjYxCgljLTUuODEsMC0xMC44NiwxLjE3LTE1LjE1LDMuNDljLTQuMywyLjMzLTcuNjIsNS43LTkuOTUsMTAuMWMtMi4zMyw0LjQtMy40OSw5LjcxLTMuNDksMTUuOTN2NDIuODlINDYxLjZ2LTgxLjU4aDEwLjU2djE0Ljg0CgljMi41Ny00LjM1LDYuMTQtNy44NiwxMC43My0xMC41N2M1LjctMy4zNiwxMi40OC01LjA1LDIwLjM2LTUuMDVjNi42MywwLDEyLjQ2LDEuMjcsMTcuNDgsMy44MWM1LjAzLDIuNTQsOC45Niw2LjM5LDExLjgxLDExLjU4CglDNTM1LjM4LDQ3My44Niw1MzYuODEsNDgwLjM5LDUzNi44MSw0ODguMjZ6Ii8+Cjxwb2x5Z29uIGNsYXNzPSJzdDMiIHBvaW50cz0iNjcwLjkyLDQyNi44NyA2NzAuOTIsNTM1LjY1IDY1OS44OSw1MzUuNjUgNjU5Ljg5LDQ0OC42NSA2MTcuMTUsNTIxLjgyIDYxMS43Miw1MjEuODIgNTY4Ljk4LDQ0OS4xNSAKCTU2OC45OCw1MzUuNjUgNTU3Ljk0LDUzNS42NSA1NTcuOTQsNDI2Ljg3IDU2Ny40Miw0MjYuODcgNjE0LjY1LDUwNy40NiA2NjEuNDUsNDI2Ljg3ICIvPgo8cGF0aCBjbGFzcz0ic3QzIiBkPSJNNzU5LjE5LDQ3My4xMWMtMy40MS02LjI3LTguMS0xMS4xNC0xNC4wNi0xNC42MWMtNS45Ni0zLjQ3LTEyLjc3LTUuMi0yMC40NC01LjIKCWMtNy41NiwwLTE0LjM3LDEuNzgtMjAuNDQsNS4zNmMtNi4wNiwzLjU4LTEwLjgzLDguNDctMTQuMjksMTQuNjljLTEuNDIsMi41My0yLjU1LDUuMjMtMy4zOCw4LjA4aDEwLjg5CgljMC40OS0xLjM0LDEuMDYtMi42NCwxLjczLTMuODljMi40OS00LjY2LDUuOTYtOC4yOSwxMC40Mi0xMC44N2M0LjQ1LTIuNTksOS40OC0zLjg5LDE1LjA3LTMuODljNS43LDAsMTAuNzMsMS4zLDE1LjA3LDMuODkKCWM0LjM1LDIuNTgsNy44LDYuMTksMTAuMzQsMTAuOGMyLjA2LDMuNzQsMy4yOSw3LjkxLDMuNjgsMTIuNTFoLTY4LjhjLTAuMTUsMS41Ny0wLjIyLDMuMTctMC4yMiw0LjgyYzAsOC4wOCwxLjgxLDE1LjI1LDUuNDMsMjEuNTIKCWMzLjYzLDYuMjcsOC42NiwxMS4xOSwxNS4wOCwxNC43NmM2LjQyLDMuNTgsMTMuODgsNS4zNiwyMi4zOCw1LjM2YzYuNTMsMCwxMi41MS0xLjE0LDE3Ljk1LTMuNDFjNS40NC0yLjI4LDkuOTctNS42LDEzLjYtOS45NQoJbC02LjIxLTcuMTVjLTMuMTEsMy42My02LjgxLDYuMzItMTEuMTEsOC4wOHMtOC45MywyLjY0LTEzLjkxLDIuNjRjLTYuMzEsMC0xMS45NC0xLjMyLTE2Ljg2LTMuOTZjLTQuOTMtMi42NC04Ljc2LTYuMzItMTEuNS0xMS4wMwoJYy0yLjMxLTMuOTUtMy42NC04LjQzLTQuMDEtMTMuNDRoNjguNThjMC0wLjYyLDAuMDItMS4yMiwwLjA3LTEuNzljMC4wNS0wLjU3LDAuMDgtMS4xMSwwLjA4LTEuNjMKCUM3NjQuMzIsNDg2LjYsNzYyLjYxLDQ3OS4zOCw3NTkuMTksNDczLjExeiIvPgo8cGF0aCBjbGFzcz0ic3QzIiBkPSJNODM5LjM3LDQyMC4zNXY0OS4xYy0zLjEzLTQuODQtNy4xMS04LjYyLTExLjg5LTExLjM0Yy01LjY1LTMuMjEtMTIuMDUtNC44Mi0xOS4xOS00LjgyCgljLTcuNzcsMC0xNC43NCwxLjczLTIwLjkxLDUuMmMtNi4xNiwzLjQ3LTExLDguMzItMTQuNTMsMTQuNTNjLTMuNTIsNi4yMi01LjI5LDEzLjQ3LTUuMjksMjEuNzZjMCw4LjE5LDEuNzYsMTUuNDEsNS4yOSwyMS42OAoJYzMuNTIsNi4yNyw4LjM3LDExLjE3LDE0LjUzLDE0LjY5YzYuMTcsMy41MiwxMy4xMyw1LjI4LDIwLjkxLDUuMjhjNy4yNSwwLDEzLjctMS42MywxOS4zNC00Ljg5YzQuOTctMi44OCw5LjA0LTYuOSwxMi4yLTEyLjA2Cgl2MTYuMTdoMTAuNTZWNDIwLjM1SDgzOS4zN3ogTTgzNS41Nyw1MTEuNDljLTIuNjQsNC44Mi02LjI3LDguNTUtMTAuODgsMTEuMTljLTQuNjEsMi42NC05LjgyLDMuOTYtMTUuNjIsMy45NgoJYy01LjcsMC0xMC44My0xLjMyLTE1LjM4LTMuOTZjLTQuNTctMi42NC04LjE5LTYuMzctMTAuODgtMTEuMTljLTIuNjktNC44Mi00LjA0LTEwLjM5LTQuMDQtMTYuNzFjMC02LjQyLDEuMzUtMTIuMDIsNC4wNC0xNi43OAoJYzIuNjktNC43Niw2LjMxLTguNDcsMTAuODgtMTEuMTFjNC41NS0yLjY0LDkuNjgtMy45NiwxNS4zOC0zLjk2YzUuODEsMCwxMS4wMSwxLjMyLDE1LjYyLDMuOTZjNC42MSwyLjY0LDguMjQsNi4zNSwxMC44OCwxMS4xMQoJYzIuNjQsNC43NiwzLjk2LDEwLjM2LDMuOTYsMTYuNzhDODM5LjUzLDUwMS4xMSw4MzguMjEsNTA2LjY4LDgzNS41Nyw1MTEuNDl6Ii8+CjxnPgoJPGc+CgkJPHBhdGggY2xhc3M9InN0MiIgZD0iTTI1Ny42NSw0ODguNzZjLTEuMTYsMi45Ni0zLjQxLDUuMjktNi4zMiw2LjU1Yy0yLjkxLDEuMjYtNi4xNCwxLjMxLTkuMSwwLjE1CgkJCWMtMi45Ni0xLjE3LTUuMjktMy40MS02LjU0LTYuMzNMMjMxLjI3LDQ3OWwyMS44Mi05LjQ3bDQuNCwxMC4xNEMyNTguNzYsNDgyLjU4LDI1OC44Miw0ODUuODEsMjU3LjY1LDQ4OC43NnoiLz4KCTwvZz4KPC9nPgo8Zz4KCTxnPgoJCTxwYXRoIGNsYXNzPSJzdDMiIGQ9Ik0yNjQuMDUsNDc2LjgybC04LjgxLTIwLjI5Yy00LjE5LTkuNjMtMTUuNDItMTQuMDUtMjUuMDUtOS44OGMtMy40MywxLjQ5LTYuMjgsMy44OS04LjI4LDYuOTQKCQkJYy0xLjk2LTIuOTYtNC43OC01LjQyLTguMjctNi45NGMtOS42My00LjE4LTIwLjg2LDAuMjUtMjUuMDUsOS44OGwtOC44MSwyMC4yOWMtNC4xOCw5LjYzLDAuMjUsMjAuODcsOS44OCwyNS4wNQoJCQljMi40NiwxLjA3LDUuMDMsMS41OCw3LjU1LDEuNThjNy4zNiwwLDE0LjM4LTQuMjksMTcuNDktMTEuNDZsNy4yMS0xNi42bDcuMjEsMTYuNmMyLjAzLDQuNjYsNS43NCw4LjI2LDEwLjQ3LDEwLjEzCgkJCWMyLjI3LDAuODksNC42MywxLjM0LDYuOTksMS4zNGMyLjU3LDAsNS4xNC0wLjUzLDcuNTctMS41OWM0LjY3LTIuMDIsOC4yNy01Ljc0LDEwLjEzLTEwLjQ3CgkJCUMyNjYuMTYsNDg2LjY2LDI2Ni4wOCw0ODEuNDksMjY0LjA1LDQ3Ni44MnogTTIxNi45Nyw0NjguODVsLTguODEsMjAuMjljLTIuNjIsNi4wMi05LjYzLDguNzktMTUuNjQsNi4xNwoJCQljLTYuMDItMi42MS04Ljc5LTkuNjMtNi4xNy0xNS42NGw4LjgxLTIwLjI5YzEuOTUtNC40Nyw2LjMzLTcuMTUsMTAuOTItNy4xNWMxLjU4LDAsMy4xOSwwLjMxLDQuNzIsMC45OAoJCQlDMjE2LjgxLDQ1NS44MiwyMTkuNTgsNDYyLjg0LDIxNi45Nyw0NjguODV6IE0yMjYuNzEsNDU5Ljc1YzEuMTYtMi45NiwzLjQxLTUuMjgsNi4zMi02LjU0YzYuMDItMi42MiwxMy4wNCwwLjE1LDE1LjY1LDYuMTYKCQkJbDQuNDEsMTAuMTVsNC40LDEwLjE0YzEuMjcsMi45MSwxLjMyLDYuMTQsMC4xNSw5LjFjLTEuMTYsMi45Ni0zLjQxLDUuMjktNi4zMiw2LjU1Yy0yLjkxLDEuMjYtNi4xNCwxLjMxLTkuMSwwLjE1CgkJCWMtMi45Ni0xLjE3LTUuMjktMy40MS02LjU0LTYuMzNMMjMxLjI3LDQ3OWwtNC40MS0xMC4xNEMyMjUuNiw0NjUuOTMsMjI1LjU1LDQ2Mi43MSwyMjYuNzEsNDU5Ljc1eiIvPgoJPC9nPgo8L2c+CjxnPgoJPGc+CgkJPHBhdGggY2xhc3M9InN0MSIgZD0iTTI5NS4wMiw0NzAuMDJjLTAuMDEtMC4wMy0wLjAxLTAuMDYtMC4wMS0wLjA5TDI5NS4wMiw0NzAuMDJDMjk1LjAxLDQ3MC4wMywyOTUuMDEsNDcwLjAyLDI5NS4wMiw0NzAuMDJ6CgkJCSBNMjk0Ljk4LDQ2OS43NmwwLjAzLDAuMThjLTAuMjEtMy40Mi0wLjY0LTYuNzktMS4zMS0xMC4wNkMyOTQuMzQsNDYzLjA5LDI5NC43Nyw0NjYuMzksMjk0Ljk4LDQ2OS43NnogTTI5Mi4yOSw0NTQuMDcKCQkJTDI5Mi4yOSw0NTQuMDdjMCwwLjAzLDAuMDEsMC4wNiwwLjAyLDAuMDljMC41MywxLjg3LDAuOTksMy43OCwxLjM5LDUuNzFjLTAuMzgtMS45Ni0wLjg2LTMuODktMS40LTUuNzgKCQkJQzI5Mi4zLDQ1NC4wOCwyOTIuMyw0NTQuMDgsMjkyLjI5LDQ1NC4wN3oiLz4KCTwvZz4KPC9nPgo8L3N2Zz4K" alt="OpenMed Solutions" width="160" height="48"></a><button class="menu" aria-controls="navigation" aria-expanded="false">Menu ☰</button><nav id="navigation" aria-label="Main navigation"><a href="#manufacturers">Manufacturers</a><a href="#market-access">Market Access Program</a><a href="#traders">Traders &amp; EPC</a><a href="#about">About</a><a href="#other">Other Services</a></nav><div class="actions"><a class="btn wa" href="https://wa.me/8801970040259">WhatsApp</a><a class="btn" href="#contact">Free Market Assessment</a></div></div></header><main id="home">
+<section class="hero lav"><div class="wrap hero-grid"><div><p class="eyebrow">For global manufacturers, traders &amp; EPC contractors</p><h1>Your on-the-ground partner in Bangladesh healthcare</h1><p>We find the right dealer, prove your product in hospitals, register it with DGDA and support you after launch, for medical, laboratory and healthcare AI technology.</p><div class="buttons"><a class="btn" href="#contact">Get a free market assessment</a><a class="btn outline" href="#market-access">See the Market Access Program</a></div></div><aside class="card signature"><p class="eyebrow">Signature service</p><h3>Bangladesh Market Access Program</h3><ol class="steps"><li><span class="circle">A</span>Product introduction to dealers</li><li><span class="circle">B</span>Find the right dealer</li><li><span class="circle">C</span>Hospital trials &amp; pricing strategy</li><li><span class="circle">D</span>Exhibition launch</li></ol></aside></div></section>
+<section class="tech"><div class="wrap"><h2>Technologies we specialise in</h2><div class="grid3"><article class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h5l3-6 4 12 3-6h5"/></svg><div><h3>Medical equipment</h3><p>Monitoring, ICU, imaging, OT and diagnostics</p></div></article><article class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v7L4 20h16l-6-10V3M7 15h10"/></svg><div><h3>Scientific &amp; laboratory technology</h3><p>IVD analysers, reagents, research labs</p></div></article><article class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4m6-4v4M9 18v4m6-4v4M2 9h4m-4 6h4m12-6h4m-4 6h4"/></svg><div><h3>Healthcare AI</h3><p>AI screening, imaging and hospital software</p></div></article></div></div></section>
+<section id="manufacturers"><div class="wrap"><p class="eyebrow">For manufacturers</p><h2>Five services, one local partner</h2><div class="grid3 services"><a href="#market-access" class="card dark wide"><p class="eyebrow">Signature</p><h3>Bangladesh Market Access Program</h3><p>Meet the right partner. Prove your product. Launch with confidence. Four modules, each ending in a written report.</p></a><article class="card soft"><h3>Regulatory Services</h3><p>DGDA registration for devices, IVD, reagents and medicines; local authorised representative and NOC; renewals.</p></article><article class="card soft"><h3>Bangladesh Desk</h3><p>Virtual office, BIDA setup, a named local contact, lead follow-up and monthly reports.</p></article><article class="card soft"><h3>Tender &amp; Project Support</h3><p>Tender alerts, specification compliance, bid preparation and local agent representation.</p></article><article class="card soft wide"><h3>Technical &amp; After-Sales</h3><p>Installation, commissioning, application training and contract service.</p></article></div></div></section>
+<section class="lav" id="market-access"><div class="wrap"><p class="eyebrow">Signature service</p><h2>Bangladesh Market Access Program</h2><p>Buy one module or a package. Every module ends with a written report.</p><div class="grid3 services" id="modules"><article class="card module "><p class="eyebrow">A</p><h3>Product introduction</h3><p>Present your product to 20–30 matched dealers, online or in Dhaka.</p><strong>You get: interested-dealer list</strong></article><article class="card module "><p class="eyebrow">B</p><h3>Find the right dealer</h3><p>We check licences, tender record, service team and competing brands.</p><strong>You get: dealer scorecard</strong></article><article class="card module "><p class="eyebrow">C</p><h3>Trial &amp; pricing</h3><p>Your device used in 3–5 hospitals or labs, with competitor and tender price analysis.</p><strong>You get: user report, pricing guide</strong></article><article class="card module wide"><p class="eyebrow">D</p><h3>Exhibition launch</h3><p>Booth, staff and pre-booked meetings at Bangladesh medical and lab exhibitions.</p><strong>You get: lead list, show report</strong></article></div><div class="packages"><span class="pill">Starter: A + B</span><span class="pill">Growth: A + B + C</span><span class="pill">Complete: A – D</span></div></div></section>
+<section id="traders"><div class="wrap split"><div><p class="eyebrow">For traders &amp; EPC contractors</p><h2>Your local team for turnkey hospital and laboratory projects</h2><p>You bring the project. We handle what needs people on the ground in Bangladesh, from bid to handover.</p><a class="btn green" href="#project-call">Book a project partner call</a></div><div class="grid2" id="projects"><article class="card "><h3>Tender representation</h3><p>Government, UN and donor projects</p></article><article class="card "><h3>Local compliance coordination</h3><p>Registration, licensing and safety approvals</p></article><article class="card "><h3>Import, clearing &amp; logistics</h3><p>From port to project site</p></article><article class="card "><h3>Site survey &amp; subcontractors</h3><p>Vetted local partners</p></article><article class="card "><h3>Installation &amp; commissioning</h3><p>Engineers on site, user training</p></article><article class="card "><h3>Third-party inspection</h3><p>Delivery and acceptance reports</p></article><article class="card wide"><h3>AMC &amp; CMC after handover</h3><p>Long-term maintenance contracts</p></article></div></div></section>
+<section class="why" id="about"><div class="wrap"><h2>Why OpenMed</h2><div class="grid3" id="benefits"><article class=""><h3>On the ground, not remote</h3><p>Our team meets your dealers, hospitals and buyers in person.</p></article><article class=""><h3>Founder-led, experienced team</h3><p>Regulatory, sales and service leaders with 10–20 years in Bangladesh healthcare.</p></article><article class=""><h3>You keep control</h3><p>OpenMed holds your registration, so you can change dealers freely.</p></article><article class=""><h3>Engineers on the team</h3><p>Demonstrations, installation, training and service.</p></article><article class=""><h3>Transparent reporting</h3><p>Fixed proposals, weekly updates, a report for every module.</p></article><article class=""><h3>Full confidentiality</h3><p>An NDA from the first meeting.</p></article></div></div></section>
+<section class="other" id="other"><div class="wrap"><h2>Other services</h2><p>For hospitals, doctors and local device suppliers in Bangladesh.</p><div class="grid4" id="extras"><article class="card soft "><h3>Hospitals</h3><p>Hospital and lab planning, price benchmarking</p></article><article class="card soft "><h3>Hospital &amp; doctor branding</h3><p>Google profiles, patient campaigns, doctor pages</p></article><article class="card soft "><h3>Device suppliers</h3><p>Sales training, tender database, AI sales assistant</p></article><article class="card soft "><h3>OpenMed Academy</h3><p>Equipment and career training</p></article></div></div></section>
+<section class="cta" id="contact"><div class="wrap"><h2>Start with a free conversation</h2><div class="grid2"><a class="contact" href="https://wa.me/8801970040259?text=Hello%20OpenMed%2C%20I%20would%20like%20a%20free%20Bangladesh%20market%20assessment."><p class="eyebrow">Manufacturers</p><h3>Free Bangladesh Market Assessment</h3><p>Registration path, competitors, price range and demand, in 3 working days.</p></a><a class="contact" id="project-call" href="https://wa.me/8801970040259?text=Hello%20OpenMed%2C%20I%20would%20like%20to%20book%20a%20project%20partner%20call."><p class="eyebrow">Traders &amp; EPC</p><h3>Free Project Partner Call</h3><p>Local requirements, timeline and partner scope for your bid.</p></a></div></div></section></main><footer><div class="wrap"><div><strong>OpenMed Solutions</strong><p class="footer-detail"><svg class="footer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>House: Rose Garden, 8B, West Nandi Para, Khilgaon, Dhaka</span></p></div><div><p class="footer-detail"><svg class="footer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.7 7.4L3 20l1.2-4.6A8.5 8.5 0 1 1 20.5 11.5Z"/><path d="M9 7.5c-.8-.4-1.5.5-1.5 1.5 0 3.2 4.3 7 7.1 7 .9 0 1.8-.8 1.5-1.5l-2-1.2-.9 1c-1.6-.6-3-2-3.6-3.6l.9-.9Z"/></svg><span>Phone / WhatsApp: <a href="https://wa.me/8801970040259">+880-1970040259</a></span></p><p class="footer-detail"><svg class="footer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:openmedsolutions@gmail.com">openmedsolutions@gmail.com</a></p><p class="footer-detail"><svg class="footer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z M14 2v6h6 M8 15l3 3 5-5"/></svg><span>Trade licence: [LICENCE NO.]</span></p></div></div></footer>
+<script>
+const menu=document.querySelector('.menu'),nav=document.querySelector('nav');function closeMenu(){nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open))});nav.addEventListener('click',e=>{if(e.target.closest('a'))closeMenu()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});
+</script></body></html>
