@@ -1,0 +1,161 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="OpenMed Solutions — your on-the-ground healthcare partner in Bangladesh."><title>OpenMed Solutions | Bangladesh Healthcare Market Access</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet"><style>
+:root{
+    --ink:#292929;
+    --purple:#4C2673;
+    --green:#0F9E75;
+    --lav:#F4EEF9;
+    --mint:#E6F7F1;
+    --white:#FFFFFF;
+    --muted:#424242;
+    --secondary-text:#666666;
+    --white-text:#FFFFFF;
+    --light-text:#F4EEF9;
+    --line:#E5E2E9;
+    --accent-border:#0F9E75;
+    --green-dark:#087354}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;color:var(--ink);font:15px/1.65 Inter,Arial,sans-serif;background:var(--white)}
+a{color:inherit;text-decoration:none}
+button,a{ -webkit-tap-highlight-color:transparent}
+a:focus-visible,button:focus-visible{outline:3px solid var(--green);outline-offset:4px}
+.wrap{width:min(1120px,calc(100% - 48px));margin:auto}
+header{background:var(--white);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:76px}
+.logo{font:700 24px/1 Poppins,sans-serif;white-space:nowrap}
+.logo span{color:var(--green)}
+.logo small{display:block;font:500 9px/1.5 Inter,sans-serif;letter-spacing:4px;color:var(--muted)}
+nav{display:flex;align-items:center;gap:19px;font-size:12px;font-weight:500}
+.actions{display:flex;gap:10px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border:1px solid var(--purple);border-radius:7px;background:var(--purple);color:var(--white-text);font-size:13px;font-weight:600;line-height:1.4;transition:transform .18s,filter .18s}
+.btn:hover,.contact:hover{filter:brightness(1.12);transform:translateY(-2px)}
+.outline{background:var(--white);color:var(--purple)}
+.green{background:var(--green);border-color:var(--green)}
+.wa{color:var(--green);border-color:var(--green);background:var(--white)}
+.nav .btn{font-size:11px;padding:11px 14px}
+.menu{display:none;background:var(--white);border:1px solid var(--line);border-radius:6px;padding:8px 12px;color:var(--ink)}
+section{padding:74px 0}
+.lav{background:var(--lav)}
+.hero{padding:84px 0}
+.hero-grid{display:grid;grid-template-columns:1.7fr 1fr;gap:12%;align-items:center}
+.eyebrow{font-size:11px;letter-spacing:1.8px;font-weight:700;color:var(--green);text-transform:uppercase;margin:0 0 10px}
+h1,h2,h3{font-family:Poppins,Arial,sans-serif;line-height:1.2;margin:0 0 14px}
+h1{font-size:clamp(35px,4.1vw,54px);letter-spacing:-1.5px}
+h2{font-size:30px;letter-spacing:-.6px}
+h3{font-size:17px}
+p{margin:0 0 14px;color:var(--muted)}
+.hero p:not(.eyebrow){font-size:17px;max-width:610px}
+.buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.card{padding:22px;border-radius:12px;background:var(--white);border:1px solid var(--line)}
+.signature{padding:27px}
+.signature h3{font-size:22px}
+.steps{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:13px}
+.steps li{display:flex;align-items:center;gap:12px;font-size:13px;font-weight:600}
+.circle{display:grid;place-items:center;flex:none;width:32px;height:32px;border-radius:50%;background:var(--purple);color:var(--white-text)}
+.steps li:last-child .circle{background:var(--green)}
+.grid3,.grid4,.grid2{display:grid;gap:16px}
+.grid3{grid-template-columns:repeat(3,1fr)}
+.grid4{grid-template-columns:repeat(4,1fr)}
+.grid2{grid-template-columns:repeat(2,1fr)}
+.wide{grid-column:1/-1}
+.tech{padding-bottom:0}
+.tech h2{font-size:20px}
+.tech .card{display:flex;gap:13px;padding:18px}
+.tech svg{width:24px;height:24px;flex:none;stroke:var(--green);fill:none;stroke-width:1.6}
+.card h3{margin-bottom:8px}
+.card p{font-size:14px;margin:0}
+.tech h3{font:600 14px Inter,sans-serif;margin:0 0 5px}
+.soft{background:var(--lav);border-color:transparent}
+.dark{background:var(--purple);color:var(--white-text);border-color:transparent}
+.dark p,.contact p{color:var(--light-text)}
+.dark .eyebrow,.contact .eyebrow{color:var(--light-text)}
+.services{margin-top:34px}
+.module .eyebrow{margin-bottom:7px}
+.module strong{display:block;font-size:12px;margin-top:9px}
+.packages{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.pill{border:1px solid var(--purple);border-radius:30px;padding:8px 16px;font-size:13px;background:var(--white)}
+.pill:last-child{background:var(--purple);color:var(--white-text)}
+.split{display:grid;grid-template-columns:1fr 1.95fr;gap:40px}
+.split .card{padding:15px 18px}
+.split h3{font:600 14px Inter,sans-serif;margin-bottom:4px}
+.split .btn{margin-top:12px}
+.why{background:var(--purple);color:var(--white-text)}
+.why .grid3{gap:28px 35px;margin-top:35px}
+.why h3{font:600 15px Inter,sans-serif;margin-bottom:7px}
+.why p{color:var(--light-text);font-size:14px;margin:0}
+.other{padding-bottom:28px}
+.other h2{font-size:26px}
+.other .card{padding:18px}
+.other h3{font-size:14px}
+.cta{text-align:center;padding-top:48px}
+.cta h2{margin-bottom:32px}
+.contact{text-align:left;display:block;padding:27px;border-radius:12px;background:var(--purple);color:var(--white-text);transition:transform .18s,filter .18s}
+.contact:last-child{background:var(--green)}
+.contact p{margin:0;font-size:14px}
+.contact h3{font-size:21px}
+.contact .eyebrow{font-size:10px}
+footer{background:var(--lav);padding:38px 0;font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:24px}
+footer p{margin:0}
+footer strong{font-size:17px}
+nav a:hover,footer a:hover{text-decoration:underline}
+@media(max-width:1100px){.nav{flex-wrap:wrap;gap:12px;padding:14px 0}
+nav{order:3;width:100%;justify-content:center}
+}
+@media(max-width:700px){.wrap{width:calc(100% - 36px)}
+section,.hero{padding:48px 0}
+.hero-grid,.split,.grid3,.grid4,.grid2{grid-template-columns:1fr;gap:14px}
+.hero-grid{gap:30px}
+.nav{flex-wrap:wrap}
+.menu{display:block;margin-left:auto}
+.nav .actions{display:none}
+nav{display:none;flex-direction:column;align-items:stretch;gap:0}
+nav.open{display:flex}
+nav a{padding:10px 0;border-top:1px solid var(--line)}
+.nav:has(nav.open) .actions{display:flex;order:4;width:100%;flex-wrap:wrap}
+.tech{padding-bottom:0}
+.other{padding-bottom:0}
+.why .grid3{gap:22px}
+footer .wrap{flex-direction:column}
+h2{font-size:26px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}
+*{transition:none!important}
+}
+
+
+/* OpenMed brand palette: alternating cards and accessible text */
+.logo{color:var(--purple)}
+
+.logo small{color:var(--secondary-text)}
+
+.eyebrow,.wa{color:var(--green-dark)}
+
+.green,.contact:last-child{background:var(--green-dark);border-color:var(--green-dark)}
+
+.services > .soft:nth-child(odd),#extras > .soft:nth-child(even){background:var(--mint)}
+
+.tech .card:nth-child(odd){background:var(--lav)}
+
+.tech .card:nth-child(even){background:var(--mint)}
+
+.tech .card:nth-child(odd) svg{stroke:var(--purple)}
+
+#projects .card:nth-child(even){background:var(--mint)}
+
+#projects .card:nth-child(odd){background:var(--lav)}
+
+footer{border-bottom:7px solid var(--accent-border)}
+
+</style></head><body><header><div class="wrap nav"><a class="logo" href="#home" aria-label="OpenMed Solutions home">Open<span>Med</span><small>SOLUTIONS</small></a><button class="menu" aria-controls="navigation" aria-expanded="false">Menu ☰</button><nav id="navigation" aria-label="Main navigation"><a href="#manufacturers">Manufacturers</a><a href="#market-access">Market Access Program</a><a href="#traders">Traders &amp; EPC</a><a href="#about">About</a><a href="#other">Other Services</a></nav><div class="actions"><a class="btn wa" href="https://wa.me/8801970040259">WhatsApp</a><a class="btn" href="#contact">Free Market Assessment</a></div></div></header><main id="home">
+<section class="hero lav"><div class="wrap hero-grid"><div><p class="eyebrow">For global manufacturers, traders &amp; EPC contractors</p><h1>Your on-the-ground partner in Bangladesh healthcare</h1><p>We find the right dealer, prove your product in hospitals, register it with DGDA and support you after launch, for medical, laboratory and healthcare AI technology.</p><div class="buttons"><a class="btn" href="#contact">Get a free market assessment</a><a class="btn outline" href="#market-access">See the Market Access Program</a></div></div><aside class="card signature"><p class="eyebrow">Signature service</p><h3>Bangladesh Market Access Program</h3><ol class="steps"><li><span class="circle">A</span>Product introduction to dealers</li><li><span class="circle">B</span>Find the right dealer</li><li><span class="circle">C</span>Hospital trials &amp; pricing strategy</li><li><span class="circle">D</span>Exhibition launch</li></ol></aside></div></section>
+<section class="tech"><div class="wrap"><h2>Technologies we specialise in</h2><div class="grid3"><article class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h5l3-6 4 12 3-6h5"/></svg><div><h3>Medical equipment</h3><p>Monitoring, ICU, imaging, OT and diagnostics</p></div></article><article class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v7L4 20h16l-6-10V3M7 15h10"/></svg><div><h3>Scientific &amp; laboratory technology</h3><p>IVD analysers, reagents, research labs</p></div></article><article class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4m6-4v4M9 18v4m6-4v4M2 9h4m-4 6h4m12-6h4m-4 6h4"/></svg><div><h3>Healthcare AI</h3><p>AI screening, imaging and hospital software</p></div></article></div></div></section>
+<section id="manufacturers"><div class="wrap"><p class="eyebrow">For manufacturers</p><h2>Five services, one local partner</h2><div class="grid3 services"><a href="#market-access" class="card dark wide"><p class="eyebrow">Signature</p><h3>Bangladesh Market Access Program</h3><p>Meet the right partner. Prove your product. Launch with confidence. Four modules, each ending in a written report.</p></a><article class="card soft"><h3>Regulatory Services</h3><p>DGDA registration for devices, IVD, reagents and medicines; local authorised representative and NOC; renewals.</p></article><article class="card soft"><h3>Bangladesh Desk</h3><p>Virtual office, BIDA setup, a named local contact, lead follow-up and monthly reports.</p></article><article class="card soft"><h3>Tender &amp; Project Support</h3><p>Tender alerts, specification compliance, bid preparation and local agent representation.</p></article><article class="card soft wide"><h3>Technical &amp; After-Sales</h3><p>Installation, commissioning, application training and contract service.</p></article></div></div></section>
+<section class="lav" id="market-access"><div class="wrap"><p class="eyebrow">Signature service</p><h2>Bangladesh Market Access Program</h2><p>Buy one module or a package. Every module ends with a written report.</p><div class="grid3 services" id="modules"><article class="card module "><p class="eyebrow">A</p><h3>Product introduction</h3><p>Present your product to 20–30 matched dealers, online or in Dhaka.</p><strong>You get: interested-dealer list</strong></article><article class="card module "><p class="eyebrow">B</p><h3>Find the right dealer</h3><p>We check licences, tender record, service team and competing brands.</p><strong>You get: dealer scorecard</strong></article><article class="card module "><p class="eyebrow">C</p><h3>Trial &amp; pricing</h3><p>Your device used in 3–5 hospitals or labs, with competitor and tender price analysis.</p><strong>You get: user report, pricing guide</strong></article><article class="card module wide"><p class="eyebrow">D</p><h3>Exhibition launch</h3><p>Booth, staff and pre-booked meetings at Bangladesh medical and lab exhibitions.</p><strong>You get: lead list, show report</strong></article></div><div class="packages"><span class="pill">Starter: A + B</span><span class="pill">Growth: A + B + C</span><span class="pill">Complete: A – D</span></div></div></section>
+<section id="traders"><div class="wrap split"><div><p class="eyebrow">For traders &amp; EPC contractors</p><h2>Your local team for turnkey hospital and laboratory projects</h2><p>You bring the project. We handle what needs people on the ground in Bangladesh, from bid to handover.</p><a class="btn green" href="#project-call">Book a project partner call</a></div><div class="grid2" id="projects"><article class="card "><h3>Tender representation</h3><p>Government, UN and donor projects</p></article><article class="card "><h3>Local compliance coordination</h3><p>Registration, licensing and safety approvals</p></article><article class="card "><h3>Import, clearing &amp; logistics</h3><p>From port to project site</p></article><article class="card "><h3>Site survey &amp; subcontractors</h3><p>Vetted local partners</p></article><article class="card "><h3>Installation &amp; commissioning</h3><p>Engineers on site, user training</p></article><article class="card "><h3>Third-party inspection</h3><p>Delivery and acceptance reports</p></article><article class="card wide"><h3>AMC &amp; CMC after handover</h3><p>Long-term maintenance contracts</p></article></div></div></section>
+<section class="why" id="about"><div class="wrap"><h2>Why OpenMed</h2><div class="grid3" id="benefits"><article class=""><h3>On the ground, not remote</h3><p>Our team meets your dealers, hospitals and buyers in person.</p></article><article class=""><h3>Founder-led, experienced team</h3><p>Regulatory, sales and service leaders with 10–20 years in Bangladesh healthcare.</p></article><article class=""><h3>You keep control</h3><p>OpenMed holds your registration, so you can change dealers freely.</p></article><article class=""><h3>Engineers on the team</h3><p>Demonstrations, installation, training and service.</p></article><article class=""><h3>Transparent reporting</h3><p>Fixed proposals, weekly updates, a report for every module.</p></article><article class=""><h3>Full confidentiality</h3><p>An NDA from the first meeting.</p></article></div></div></section>
+<section class="other" id="other"><div class="wrap"><h2>Other services</h2><p>For hospitals, doctors and local device suppliers in Bangladesh.</p><div class="grid4" id="extras"><article class="card soft "><h3>Hospitals</h3><p>Hospital and lab planning, price benchmarking</p></article><article class="card soft "><h3>Hospital &amp; doctor branding</h3><p>Google profiles, patient campaigns, doctor pages</p></article><article class="card soft "><h3>Device suppliers</h3><p>Sales training, tender database, AI sales assistant</p></article><article class="card soft "><h3>OpenMed Academy</h3><p>Equipment and career training</p></article></div></div></section>
+<section class="cta" id="contact"><div class="wrap"><h2>Start with a free conversation</h2><div class="grid2"><a class="contact" href="https://wa.me/8801970040259?text=Hello%20OpenMed%2C%20I%20would%20like%20a%20free%20Bangladesh%20market%20assessment."><p class="eyebrow">Manufacturers</p><h3>Free Bangladesh Market Assessment</h3><p>Registration path, competitors, price range and demand, in 3 working days.</p></a><a class="contact" id="project-call" href="https://wa.me/8801970040259?text=Hello%20OpenMed%2C%20I%20would%20like%20to%20book%20a%20project%20partner%20call."><p class="eyebrow">Traders &amp; EPC</p><h3>Free Project Partner Call</h3><p>Local requirements, timeline and partner scope for your bid.</p></a></div></div></section></main><footer><div class="wrap"><div><strong>OpenMed Solutions</strong><p>House: Rose Garden, 8B, West Nandi Para, Khilgaon, Dhaka</p></div><div><p>Phone / WhatsApp: <a href="tel:+8801970040259">+880-1970040259</a></p><p><a href="mailto:openmedsolutions@gmail.com">openmedsolutions@gmail.com</a></p><p>Trade licence: [LICENCE NO.]</p></div></div></footer>
+<script>
+const menu=document.querySelector('.menu'),nav=document.querySelector('nav');function closeMenu(){nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open))});nav.addEventListener('click',e=>{if(e.target.closest('a'))closeMenu()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});
+</script></body></html>
